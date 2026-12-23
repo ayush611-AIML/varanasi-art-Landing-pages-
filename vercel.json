@@ -1,3 +1,365 @@
 {
-  "cleanUrls": true
+    "cleanUrls":  true,
+    "rewrites":  [
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "tufted-tapestry.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/01-tufted-tapestry/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "tufted-tapestry.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/01-tufted-tapestry/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-tarang.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/02-kashi-tarang/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-tarang.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/02-kashi-tarang/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-vaibhav.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/03-kashi-vaibhav/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-vaibhav.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/03-kashi-vaibhav/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "legacies-of-kashi.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/04-legacies-of-kashi/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "legacies-of-kashi.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/04-legacies-of-kashi/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "mayuranjali.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/05-mayuranjali/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "mayuranjali.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/05-mayuranjali/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-darshan.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/06-kashi-darshan/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-darshan.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/06-kashi-darshan/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "wheel-of-dharma.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/07-wheel-of-dharma/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "wheel-of-dharma.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/07-wheel-of-dharma/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-shilp.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/08-kashi-shilp/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "kashi-shilp.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/08-kashi-shilp/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "silence-within.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/09-silence-within/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "silence-within.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/09-silence-within/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "lacquered-wood-legacy.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/10-lacquered-wood-legacy/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "lacquered-wood-legacy.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/10-lacquered-wood-legacy/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "swaranjali.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/11-swaranjali/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "swaranjali.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/11-swaranjali/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "forest-of-bliss.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/12-forest-of-bliss/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "forest-of-bliss.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/12-forest-of-bliss/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "lokdhara.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/13-lokdhara/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "lokdhara.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/13-lokdhara/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "jyotirganga.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/14-jyotirganga/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "jyotirganga.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/14-jyotirganga/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "echoes-of-banaras.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/15-echoes-of-banaras/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "echoes-of-banaras.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/15-echoes-of-banaras/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "panch-shishya.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/16-panch-shishya/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "panch-shishya.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/16-panch-shishya/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "woven-legacy.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/17-woven-legacy/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "woven-legacy.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/17-woven-legacy/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "vessel-of-eternity.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/18-vessel-of-eternity/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "vessel-of-eternity.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/18-vessel-of-eternity/:path+"
+                     }
+                 ]
 }
