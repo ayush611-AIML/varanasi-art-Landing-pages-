@@ -360,6 +360,10 @@
                                      }
                                  ],
                          "destination":  "/18-vessel-of-eternity/:path+"
+                     },
+                     {
+                         "source":  "/",
+                         "destination":  "/directory.html"
                      }
                  ]
 }
