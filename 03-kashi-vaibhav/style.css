@@ -73,16 +73,13 @@ main,.x,.pn{padding-left:max(20px,env(safe-area-inset-left),calc(50% - 520px));p
 
 /* CREDITS SECTION */
 .credits{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:28px;text-align:left}
-.c-card{padding:26px 24px;border-radius:20px;background:linear-gradient(155deg,#ffffff16,#ffffff06);border:1px solid #d4ad6638;box-shadow:0 20px 40px -25px #000;transition:transform .35s,border-color .35s}
-.c-card:hover{transform:translateY(-4px);border-color:#d4ad6688}
-.credits h3{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:25px;color:#f1d597;margin-bottom:12px;letter-spacing:.02em}
-.credits .p-name{font-size:16px;font-weight:400;color:#fff8ec;line-height:1.55}
-.credits .p-role{font-size:14px;color:#e6c483;line-height:1.45;margin-bottom:10px}
+.c-card{padding:26px 24px;border-radius:20px;background:#fffaf1;border:1px solid #d4ad6666;box-shadow:0 24px 50px -24px #000;transition:transform .35s,border-color .35s,box-shadow .35s}
+.c-card:hover{transform:translateY(-4px);border-color:#d4ad66cc}
+.credits h3{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:25px;color:#7a1219;margin-bottom:12px;letter-spacing:.02em}
+.credits .p-name{font-size:16px;font-weight:400;color:#2b211c;line-height:1.55}
+.credits .p-role{font-size:14px;color:#8a6a2e;line-height:1.45;margin-bottom:10px}
 .credits .p-role:last-child,.credits .p-name:last-child{margin-bottom:0}
-.x:nth-of-type(even) .c-card{background:#fffaf1;border-color:#d4ad6655;box-shadow:0 20px 40px -28px #4d0d14}
-.x:nth-of-type(even) .credits h3{color:#7a1219}
-.x:nth-of-type(even) .credits .p-name{color:#2b211c}
-.x:nth-of-type(even) .credits .p-role{color:#8a6a2e}
+.x:nth-of-type(even) .c-card{box-shadow:0 20px 40px -28px #4d0d14}
 @media(min-width:860px){.credits{grid-template-columns:repeat(6,1fr)}.c-card{grid-column:span 2}.c-card.c-wide{grid-column:span 3}}
 @media(max-width:600px){.credits{gap:12px;margin-top:20px}.c-card{padding:20px 18px;border-radius:16px}.credits h3{font-size:23px}}
 @media(hover:none){.c-card:hover{transform:none}}
