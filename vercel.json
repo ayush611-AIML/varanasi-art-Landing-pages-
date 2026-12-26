@@ -362,6 +362,26 @@
                      },
                      {
                          "source":  "/",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "divine-trishul-resonance.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/19-divine-trishul-resonance/index.html"
+                     },
+                     {
+                         "source":  "/:path+",
+                         "has":  [
+                                     {
+                                         "type":  "host",
+                                         "value":  "divine-trishul-resonance.theartkommune.in"
+                                     }
+                                 ],
+                         "destination":  "/19-divine-trishul-resonance/:path+"
+                     },
+                     {
+                         "source":  "/",
                          "destination":  "/directory.html"
                      }
                  ]
